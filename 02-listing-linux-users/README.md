@@ -1,4 +1,4 @@
-## LAB - ## **2.
+## LAB 02.
 ## **1. Lab Scenario**
 
 You are a Linux System Administrator responsible for inspecting user accounts on a Red Hat Enterprise Linux 10 server.
